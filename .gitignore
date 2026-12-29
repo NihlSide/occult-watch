@@ -1,0 +1,16 @@
+# Runtime output
+matches.jsonl
+*.jsonl
+*.seen.json
+*.seen.json.tmp
+logs/
+*.log
+
+# Probe/scratch files
+probe/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

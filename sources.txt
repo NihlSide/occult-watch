@@ -1,0 +1,52 @@
+# occult-watch sources
+# One source per line:   Name | https://example.org/page
+# The "Name |" part is optional; without it the host name is used.
+# Lines starting with # are disabled or comments. A trailing " #" comment is ignored.
+# Only public pages are supported. Sources disallowed by robots.txt, blocked by
+# a login, captcha or anti-bot page, or returning errors are skipped and logged.
+#
+# Checked on 2026-12-29: every enabled URL below returned HTTP 200 and is allowed
+# by its site's robots.txt.
+
+# --- Archives: grimoires and esoteric texts (archive.org advanced search API, JSON) ---
+archive.org: grimoire titles | https://archive.org/advancedsearch.php?q=title%3A%28grimoire+OR+goetia+OR+necronomicon+OR+%22grand+grimoire%22+OR+%22key+of+solomon%22+OR+%22book+of+shadows%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=publicdate&sort%5B%5D=publicdate+desc&rows=50&page=1&output=json
+archive.org: occult subjects | https://archive.org/advancedsearch.php?q=%28subject%3Agrimoire+OR+subject%3Agoetia+OR+subject%3A%22occultism%22+OR+subject%3A%22demonology%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=creator&fl%5B%5D=publicdate&sort%5B%5D=publicdate+desc&rows=50&page=1&output=json
+
+# --- Occult forums ---
+OccultForums.com forum index | https://www.occultforums.com/
+# The forum index shows each sub-forum's latest thread title. The site rewrites
+# thread links to "/", so alerts point at the index page itself.
+
+# --- Public Telegram channel archives (format: https://t.me/s/<channel>) ---
+Telegram: Occult Grimoire (Ukrainian-language magic channel) | https://t.me/s/occult_grimoire
+# Add more channels by copying the line above and changing the channel name.
+
+# --- Rare occult book dealers / auctions (RSS) ---
+Miskatonic Books feed (rare occult books and auctions) | https://www.miskatonicbooks.com/feed/
+# Note: miskatonicbooks.com asks for Crawl-delay: 600 in robots.txt. occult-watch
+# honours it by fetching this source at most once every 600 seconds.
+The Occult Library blog feed | https://www.occultlibrary.org/blog?format=rss
+
+# ---------------------------------------------------------------------------
+# Disabled examples: kept for reference, NOT polled.
+# ---------------------------------------------------------------------------
+
+# eBay completed/sold listings. eBay's robots.txt disallows search pages
+# (/sch/) for generic crawlers, so this stays disabled.
+# eBay sold listings: grimoire | https://www.ebay.com/sch/i.html?_nkw=grimoire&LH_Sold=1&LH_Complete=1
+
+# AbeBooks search. AbeBooks' robots.txt disallows /search/ for generic crawlers.
+# AbeBooks: grimoire | https://www.abebooks.com/servlet/SearchResults?kn=grimoire&sts=t
+
+# LiveAuctioneers search. Its robots.txt disallows /search? for generic crawlers.
+# LiveAuctioneers: occult | https://www.liveauctioneers.com/search?keyword=occult
+
+# Reddit r/occult. Reddit's robots.txt disallows everything for generic crawlers.
+# Reddit r/occult | https://www.reddit.com/r/occult/.rss
+
+# Open Library search API. Open Library's robots.txt disallows /search and /api.
+# Open Library: grimoire | https://openlibrary.org/search.json?q=grimoire
+
+# Wizard Forums returned a Cloudflare anti-bot challenge (HTTP 403). Not bypassed.
+# Wizard Forums | https://wizardforums.com/
+

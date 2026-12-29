@@ -1,0 +1,146 @@
+# occult-watch keywords
+# One keyword or phrase per line. Matching is case-insensitive and uses word
+# boundaries, so "Bael" matches "Bael," or "(Bael)" but not "Baelor".
+# Lines starting with # are comments. A trailing " #" comment is ignored.
+# Blank lines are ignored.
+# If a keyword only appears inside a longer keyword (e.g. "Key of Solomon"
+# inside "Lesser Key of Solomon"), only the longer one is reported.
+# Spirit names that are also common English words (Aim, Amy, Vine) are left out
+# on purpose because they produce mostly false alerts.
+
+# --- Spirit names (Goetic and other traditional spirits/deities) ---
+Bael
+Agares
+Vassago
+Gamigin
+Marbas
+Valefor
+Amon
+Barbatos
+Paimon
+Buer
+Gusion
+Sitri
+Beleth
+Leraje
+Eligos
+Zepar
+Botis
+Bathin
+Sallos
+Purson
+Marax
+Ipos
+Naberius
+Glasya-Labolas
+Bune
+Ronove
+Berith
+Astaroth
+Forneus
+Foras
+Asmodeus
+Gaap
+Furfur
+Marchosias
+Stolas
+Phenex
+Halphas
+Malphas
+Raum
+Focalor
+Vepar
+Sabnock
+Shax
+Bifrons
+Vual
+Haagenti
+Crocell
+Furcas
+Balam
+Alloces
+Caim
+Murmur
+Orobas
+Gremory
+Ose
+Orias
+Vapula
+Zagan
+Volac
+Andras
+Haures
+Andrealphus
+Cimeies
+Amdusias
+Belial
+Decarabia
+Seere
+Dantalion
+Andromalius
+Lilith
+Hecate
+Hekate
+Morrigan
+The Morrigan
+
+# --- Grimoire and esoteric text titles ---
+Goetia
+Lesser Key of Solomon
+Greater Key of Solomon
+Key of Solomon
+Lemegeton
+Grand Grimoire
+Grimorium Verum
+Book of Abramelin
+Abramelin
+Picatrix
+Ars Notoria
+Heptameron
+Sworn Book of Honorius
+Sixth and Seventh Books of Moses
+Munich Manual of Demonic Magic
+Book of St. Cyprian
+Grimoire of Pope Honorius
+Pseudomonarchia Daemonum
+Book of Shadows
+Necronomicon
+Three Books of Occult Philosophy
+De Occulta Philosophia
+
+# --- Ritual object terms ---
+athame
+bolline
+pentacle
+sigil
+talisman
+scrying mirror
+black mirror
+crystal ball
+magic circle
+ritual dagger
+censer
+grimoire
+Book of Spirits
+spirit vessel
+altar cloth
+
+# --- Historical, published occult authors (deceased; no living private individuals) ---
+Aleister Crowley
+John Dee
+Edward Kelley
+Heinrich Cornelius Agrippa
+Eliphas Levi
+S. L. MacGregor Mathers
+MacGregor Mathers
+Arthur Edward Waite
+A. E. Waite
+Paracelsus
+Giordano Bruno
+Francis Barrett
+Johann Weyer
+Reginald Scot
+Papus
+Austin Osman Spare
+Dion Fortune
+Israel Regardie
